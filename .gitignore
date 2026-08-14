@@ -1,0 +1,32 @@
+# Python virtual environments
+**/venv/
+**/env/
+**/ENV/
+
+# Python cache files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# IDE config folders
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Project-specific environment variables
+**/.env
+
+# Temporary and parsed text files from docx conversion
+Complexity.docx.txt
+Promism.docx.txt
+rnd/databse.docx.txt
+read_docx.py
+
+# System files
+.DS_Store
+Thumbs.db

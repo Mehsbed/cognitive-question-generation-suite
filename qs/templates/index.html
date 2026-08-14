@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Question Generator</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 AI Question Generator</h1>
+            <p class="subtitle">Powered by gpt-oss:20b via Ollama · MCQ Generation + Validation Engine</p>
+        </header>
+
+        <div class="card">
+            <form id="questionForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="stream">Stream *</label>
+                        <input
+                            type="text"
+                            id="stream"
+                            name="stream"
+                            placeholder="e.g., Science, Commerce, Arts"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="career_path">Career Path *</label>
+                        <input
+                            type="text"
+                            id="career_path"
+                            name="career_path"
+                            placeholder="e.g., Engineering, Medicine, Business"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="grade">Grade / Semester *</label>
+                        <input
+                            type="text"
+                            id="grade"
+                            name="grade"
+                            placeholder="e.g., 10th Grade, Semester 5"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject / Topic *</label>
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="e.g., Biology, Mathematics, Economics"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subtopic">Subtopic *</label>
+                        <input
+                            type="text"
+                            id="subtopic"
+                            name="subtopic"
+                            placeholder="e.g., Photosynthesis, Quadratic Equations"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="difficulty">Difficulty Level *</label>
+                        <select id="difficulty" name="difficulty" required>
+                            <option value="">Select difficulty</option>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="question_type">Question Type *</label>
+                        <select id="question_type" name="question_type" required>
+                            <option value="MCQ">Multiple Choice (MCQ)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="num_questions">Number of Questions *</label>
+                        <input
+                            type="number"
+                            id="num_questions"
+                            name="num_questions"
+                            min="1"
+                            max="20"
+                            value="5"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-generate" id="generateBtn">
+                    <span class="btn-text">Generate & Validate Questions</span>
+                    <span class="btn-icon">✨</span>
+                </button>
+            </form>
+        </div>
+
+        <div id="loadingSection" class="loading-section hidden">
+            <div class="spinner"></div>
+            <p class="loading-text">Generating & validating questions with AI...</p>
+            <p class="loading-sub">This may take a few minutes — please wait</p>
+        </div>
+
+        <!-- SECTION 1: Generated Questions -->
+        <div id="questionsSection" class="result-section hidden">
+            <div class="result-header">
+                <div class="result-header-left">
+                    <span class="section-badge">SECTION 1</span>
+                    <h2>Generated Questions</h2>
+                </div>
+                <button id="copyQuestionsBtn" class="btn-copy">📋 Copy Questions</button>
+            </div>
+            <div id="questionsContent" class="result-content questions-content"></div>
+        </div>
+
+        <!-- SECTION 2: Validation & Verification Report -->
+        <div id="validationSection" class="result-section validation-section hidden">
+            <div class="result-header">
+                <div class="result-header-left">
+                    <span class="section-badge section-badge-audit">SECTION 2</span>
+                    <h2>Validation &amp; Verification Report</h2>
+                </div>
+                <button id="copyReportBtn" class="btn-copy btn-copy-audit">📋 Copy Report</button>
+            </div>
+            <div id="validationContent" class="result-content validation-content"></div>
+        </div>
+
+        <!-- Copy All Button (shown when both sections visible) -->
+        <div id="copyAllSection" class="copy-all-section hidden">
+            <button id="copyAllBtn" class="btn-copy-all">📄 Copy Full Output</button>
+        </div>
+
+        <div id="errorSection" class="error-section hidden">
+            <div class="error-content">
+                <span class="error-icon">⚠️</span>
+                <p id="errorMessage"></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('questionForm');
+        const loadingSection = document.getElementById('loadingSection');
+        const questionsSection = document.getElementById('questionsSection');
+        const validationSection = document.getElementById('validationSection');
+        const copyAllSection = document.getElementById('copyAllSection');
+        const errorSection = document.getElementById('errorSection');
+        const questionsContent = document.getElementById('questionsContent');
+        const validationContent = document.getElementById('validationContent');
+        const errorMessage = document.getElementById('errorMessage');
+        const generateBtn = document.getElementById('generateBtn');
+
+        // Split raw output into Questions section and Validation section
+        function splitOutput(rawText) {
+            const separator = /[-]{20,}\s*VALIDATION\s*[&＆]\s*VERIFICATION\s*REPORT\s*[-]{20,}/i;
+            const match = rawText.search(separator);
+
+            if (match !== -1) {
+                const questionsRaw = rawText.substring(0, match).trim();
+                const validationRaw = rawText.substring(match).trim();
+                return { questions: questionsRaw, validation: validationRaw };
+            }
+
+            // Fallback: try splitting on the header line itself
+            const altSplit = rawText.indexOf('VALIDATION & VERIFICATION REPORT');
+            if (altSplit !== -1) {
+                return {
+                    questions: rawText.substring(0, altSplit).trim(),
+                    validation: rawText.substring(altSplit).trim()
+                };
+            }
+
+            // If no separator found, show everything as questions
+            return { questions: rawText, validation: null };
+        }
+
+        // Form submission handler
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            // Hide previous results/errors
+            questionsSection.classList.add('hidden');
+            validationSection.classList.add('hidden');
+            copyAllSection.classList.add('hidden');
+            errorSection.classList.add('hidden');
+
+            // Show loading
+            loadingSection.classList.remove('hidden');
+            generateBtn.disabled = true;
+
+            // Collect form data (including new subtopic field)
+            const formData = {
+                stream: document.getElementById('stream').value.trim(),
+                career_path: document.getElementById('career_path').value.trim(),
+                grade: document.getElementById('grade').value.trim(),
+                subject: document.getElementById('subject').value.trim(),
+                subtopic: document.getElementById('subtopic').value.trim(),
+                difficulty: document.getElementById('difficulty').value,
+                question_type: document.getElementById('question_type').value,
+                num_questions: parseInt(document.getElementById('num_questions').value)
+            };
+
+            try {
+                const response = await fetch('/generate', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+
+                const data = await response.json();
+
+                loadingSection.classList.add('hidden');
+                generateBtn.disabled = false;
+
+                if (data.success && data.questions) {
+                    const { questions, validation } = splitOutput(data.questions);
+
+                    // Always show questions section
+                    questionsContent.textContent = questions;
+                    questionsSection.classList.remove('hidden');
+
+                    // Show validation section if present
+                    if (validation) {
+                        validationContent.textContent = validation;
+                        validationSection.classList.remove('hidden');
+                        copyAllSection.classList.remove('hidden');
+                    }
+
+                    // Scroll to questions
+                    questionsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                } else {
+                    errorMessage.textContent = data.error || 'Failed to generate questions';
+                    errorSection.classList.remove('hidden');
+                }
+
+            } catch (error) {
+                loadingSection.classList.add('hidden');
+                generateBtn.disabled = false;
+                errorMessage.textContent = `Network error: ${error.message}. Please ensure the server is running.`;
+                errorSection.classList.remove('hidden');
+            }
+        });
+
+        // Copy Questions
+        document.getElementById('copyQuestionsBtn').addEventListener('click', () => {
+            copyToClipboard(questionsContent.textContent, document.getElementById('copyQuestionsBtn'));
+        });
+
+        // Copy Report
+        document.getElementById('copyReportBtn').addEventListener('click', () => {
+            copyToClipboard(validationContent.textContent, document.getElementById('copyReportBtn'));
+        });
+
+        // Copy All
+        document.getElementById('copyAllBtn').addEventListener('click', () => {
+            const full = questionsContent.textContent + '\n\n' + validationContent.textContent;
+            copyToClipboard(full, document.getElementById('copyAllBtn'));
+        });
+
+        function copyToClipboard(text, btn) {
+            navigator.clipboard.writeText(text).then(() => {
+                const orig = btn.textContent;
+                btn.textContent = '✓ Copied!';
+                btn.style.background = 'linear-gradient(135deg, #10b981, #059669)';
+                setTimeout(() => {
+                    btn.textContent = orig;
+                    btn.style.background = '';
+                }, 2000);
+            }).catch(err => alert('Failed to copy: ' + err));
+        }
+
+        // Number input clamp
+        document.getElementById('num_questions').addEventListener('input', (e) => {
+            const v = parseInt(e.target.value);
+            if (v < 1) e.target.value = 1;
+            if (v > 20) e.target.value = 20;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,650 @@
+================================================================================
+Question Generation Report with DOK Analysis
+Class: 10 | Subject: Mathematics | Topic: Newton'S Laws
+Target Difficulty: Medium
+Generated: 2026-02-02 11:43:16
+================================================================================
+
+Statistics:
+  Total Questions: 25
+  Accuracy: 25/25 (100.0%)
+  Average Score: 59.1/100
+
+DOK Distribution:
+  DOK 1 (Recall): 0 (0.0%)
+  DOK 2 (Skills/Concepts): 23 (92.0%)
+  DOK 3 (Strategic): 2 (8.0%)
+  DOK 4 (Extended): 0 (0.0%)
+
+================================================================================
+Question 1 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A car accelerates uniformly from rest at a constant acceleration of 2 m/s². If it travels 120 m in 10 seconds, find its final velocity and displacement.
+
+A) -20 m/s
+B) 20 m/s ← CORRECT
+C) 40 m/s
+D) 60 m/s
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 9.7 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 2 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A particle moves along a straight line with an initial velocity u = 10 m/s. The equation of motion is given by s = ut + (1/2)at^2, where s is the displacement and t is time in seconds. If the acceleration a changes from -2 m/s^2 to 3 m/s^2 as time increases, find the displacement when t = 4 seconds.
+
+A) 14 m
+B) 16 m
+C) 20 m + 4t ← CORRECT
+D) 44 m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 5 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 8.2 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 3 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 59/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+An object of mass 5 kg is moving with an initial velocity of 20 m/s. The net force acting on the object changes from +10 N to -15 N. Find its acceleration when it travels a distance of 30 meters.
+
+A) 2.4 m/s^2
+B) 1.6 m/s^2
+C) 3.8 m/s^2 ← CORRECT
+D) 5.0 m/s^2
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 6.1 → 4 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 4 | Type: Subjective
+Target: Medium | Analyzed: MEDIUM | Score: 52/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+ A 5 kg block is attached to a horizontal, massless spring of spring constant 20 N/m. The block is displaced by 0.2 m from its equilibrium position and released from rest. Find the maximum displacement x that the block will reach when it comes to rest after one oscillation.
+
+Answer:  To solve this problem, we need to use Newton's laws of motion and the concept of simple harmonic motion (SHM). We can start by applying Newton's second law to the block: F = ma where F is the net force acting on the block, m is its mass, and a is its acceleration. Since the spring is attached to the block, we know that there will be a restoring force acting on it when it is displaced. This force can be represented by Hooke's law: F = -kx where k is the spring constant and x is the displacement from equilibrium. We can substitute this expression for F into Newton's second law equation: -kx = ma Rearranging to solve for a, we get: a = -kx/m This is the acceleration of the block as a function of its displacement. However, since the block is undergoing simple harmonic motion, we know that its acceleration is also given by: a = -ω^2 x where ω is the angular frequency of the oscillation. Equating these two expressions for a, we get: -ω^2 x = -kx/m Simplifying and solving for ω, we get: ω = √(k/m) Now that we have found the angular frequency, we can find the maximum displacement x using the equation: v_max = ω max x where v_max is the maximum velocity. Since the block comes to rest after one oscillation, its final velocity must be zero. We can use this fact to find the maximum displacement x: v_max = 0 ω max x = 0 Solving for x, we get: x = 0 However, this doesn't make sense in the context of the problem, since we know that the block is displaced by 0.2 m initially. Rearranging the equation v_max = ω max x to solve for x, we get: x = v_max / ω_max Substituting the expression for ω_max from earlier, we get: x = √(k/m) x (0) This still doesn't make sense. However, we can use the fact that the block is undergoing simple harmonic motion to find its maximum displacement. The amplitude of a simple harmonic oscillation is given by: A = x_max where A is the amplitude and x_max is the maximum displacement. Using the equation for simple harmonic motion, we get: x_max = v_max / ω_max Substituting the expression for ω_max from earlier, we get: x_max = √(k/m) x (0) This still doesn't make sense. However, we can use the fact that the block is undergoing simple harmonic motion to find its maximum displacement. The correct approach would be to use the equation of motion for a block attached to a spring: x(t) = A cos(ωt + φ) where A is the amplitude, ω is the angular frequency, and φ is the phase angle. We know that the initial displacement is 0.2 m, so we can write: x(0) =
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 8 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 5.7 → 4 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Not an MCQ → 0 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 5 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A particle of mass 5 kg is moving along a straight line with an initial velocity of 20 m/s. The acceleration of the particle varies as per the equation a = (t^2) + 10t, where 'a' is in m/s^2 and 't' is in seconds. Find the displacement of the particle after 8 seconds.
+
+A) -80
+B) 12
+C) 40 ← CORRECT
+D) 20
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 7.6 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 6 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 59/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A body of mass 10 kg is moving in a straight line with an initial velocity u = 20 m/s. The force applied to the body varies with time according to F(t) = 2t N (in Newtons), where t is in seconds. Find the displacement of the body after 3 s.
+
+A) 30 m
+B) 40 m ← CORRECT
+C) 50 m
+D) -20 m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 6.1 → 4 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 7 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A particle of mass 'm' moves along a straight line with an initial velocity 'u'. The acceleration of the particle is given by the equation a = (k/m)t^2, where k is a constant. Find the displacement of the particle after time 't', if its initial position is 0 m and final position is x.
+
+A) x = ut - (1/2)kt^3 ← CORRECT
+B) x = ut + (1/6)kt^3
+C) x = ut - (1/12)kt^2
+D) x = ut + (1/4)kt
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 10 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 9.0 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 8 | Type: Subjective
+Target: Medium | Analyzed: MEDIUM | Score: 52/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A body of mass 'm' is moving in a horizontal circular path with constant speed. The radius of the circle is 'r'. Calculate the force acting on the body, given that centripetal acceleration is 4 m/s² and mass is 10 kg.
+
+Answer:  The force acting on the body can be calculated by using Newton's second law of motion and the concept of centripetal acceleration. Firstly, we need to calculate the centripetal acceleration (a_c) in terms of velocity (v), radius (r), and mass (m). The formula for centripetal acceleration is given by: a_c = v²/r Given that centripetal acceleration is 4 m/s² and mass is 10 kg, we can calculate the velocity using the above formula. a_c = v²/r 4 = v²/r v² = 4r v = √(4r) Now, using Newton's second law of motion (F = ma), we can write: Force (F) = mass × acceleration Since acceleration is centripetal acceleration which is a_c, so F = m × a_c Substituting the value of mass 'm' and acceleration 'a_c', we get: F = 10 kg × 4 m/s² = 40 N Hence, the force acting on the body is 40 N.
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 10 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 6.3 → 4 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Not an MCQ → 0 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 9 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A particle moves along a straight line with an initial velocity of 10 m/s and acceleration given by a(t) = -2t + 5. Find the displacement of the particle when t = 4 s.
+
+A) -16 m ← CORRECT
+B) -18 m
+C) 6 m
+D) 8 m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 8.2 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 10 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A particle of mass 5 kg is moving in a circular path with a speed of 20 m/s. The radius of the circular path is given by r = 30 - 2t, where t is time in seconds. If the acceleration of the particle at any time t is: a(t) = (1200 - 10t^2) m/s^2 Find the displacement of the particle after 4 seconds.
+
+A) 24 m
+B) 28 m
+C) 32 m ← CORRECT
+D) 36 m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 8.7 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 11 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A body of mass 'm' is moving with an initial velocity 'u' and undergoes a uniform acceleration 'a'. When the time becomes 't', it covers a distance 's'.
+
+A) s = (1/2)at^2 + ut ← CORRECT
+B) s = at^2 - 0.5at^2
+C) s = (1/2)mu^2 + at
+D) s = u^2 / (4a)
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 4 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 7.6 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 12 | Type: Subjective
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 3 - DOK 3 (Strategic Thinking)
+================================================================================
+
+ A particle of mass 'm' is moving in a straight line with an initial velocity 'u'. The force acting on it due to the frictional force is given by F = -μmg, where μ is the coefficient of kinetic friction and g is the acceleration due to gravity. If the particle decelerates uniformly from its initial velocity u to 2/5 of its initial velocity in a time period t1, then find the acceleration of the particle as it comes to rest.
+
+Answer:  To solve this problem, we need to use Newton's second law of motion and kinematic equations. Let's break down the solution into steps: 1. First, we can write the equation of motion using Newton's second law of motion: F = ma Since the force acting on the particle is due to frictional force, we can substitute F = -μmg in the equation. -μmg = ma Now, divide both sides by 'm' to get: -a = μg This implies that the acceleration due to friction is equal to μg. 2. Next, we are given that the particle decelerates uniformly from its initial velocity u to 2/5 of its initial velocity in a time period t1. We can use the kinematic equation v = u + at to relate the initial and final velocities with the acceleration and time period: u - (2/5)u = at1 Simplifying this, we get: (3/5)u = at1 3. Now, let's find the value of 'a' using the kinematic equation v = u + at. We know that the particle comes to rest when its velocity is zero. So, we can set up the equation: 0 = u - (2/5)u Simplifying this, we get: (3/5)u = 0 Now, substitute this value of (3/5)u in the kinematic equation from step 2 to find 'a' in terms of u and t1. (3/5)u = a(t1) Now divide both sides by t1 (3/5)u/t1 = a 4. Now that we have 'a', let's substitute its value back into the equation from step 1: -a = μg Substituting (3/5)u/t1 for 'a' -(3/5)u/t1 = μg 5. Multiply both sides by -1 (3/5)u/t1 = μg 6. Now that we have the equation in terms of u, t1 and μ, g we can solve it to find the value of acceleration. Rearranging the equation from step 6 we get, a = -(3/5)u/t1 Since μ and g are constants, let's separate them out and substitute their values. However, since this is a multiple choice question with no numerical options provided, we can assume any numerical value for u, t1, μ and g. Let's say the value of u = 10m/s, t1=2s, μ=0.5 and g =9.8 m/s² Substitute these values into the equation from step 6. a = -(3/5)(10m/s)/(2s) a = -
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 7 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 3 (Strategic Thinking) → 15 pts
+  • Language: FK Grade 13.7 → 10 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Not an MCQ → 0 pts
+
+DOK Reasoning: Question requires strategic thinking, analysis, or multi-step reasoning | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 13 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+An object is projected upwards with an initial velocity of 20 m/s from the surface of the Earth. The acceleration due to gravity is acting opposite to the direction of motion and its magnitude is 9.8 m/s². Find the maximum height reached by the object, given that it takes 4 seconds for the object to reach its maximum height.
+
+A) (5 × 9.8 = 49) + 20^2 / (2 × 9.8) ← CORRECT
+B) 15 × 9.8 + 20
+C) 40 × 9.8 - 20
+D) 25 × 9.8 + 400
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 5 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 9.8 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 14 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 65/100
+DOK Level: 3 - DOK 3 (Strategic Thinking)
+================================================================================
+
+A 10 kg block is attached to a horizontal frictionless spring with a force constant of 100 N/m. The block is displaced by 2 m from its equilibrium position and then released from rest. Assuming the acceleration due to gravity is 9.8 m/s², find the maximum velocity when the displacement becomes 1 m.
+
+A) 4 m/s
+B) 6 m/s
+C) 3.2 m/s ← CORRECT
+D) 2.5 m/s
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 3 (Strategic Thinking) → 15 pts
+  • Language: FK Grade 8.5 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires strategic thinking, analysis, or multi-step reasoning | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 15 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 59/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A car is moving in a circular path with a constant speed of 25 m/s. The driver applies the brakes to slow down the car. If the acceleration due to gravity (g) is 9.8 m/s² and the initial velocity (u) is 20 m/s, find the displacement of the car after 4 seconds.
+
+A) -100 m
+B) -90 m ← CORRECT
+C) 0 m
+D) -120 m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 6.0 → 4 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 16 | Type: Subjective
+Target: Medium | Analyzed: MEDIUM | Score: 55/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+ A particle of mass 2 kg is moving in a circular path of radius 4 m. The centripetal force acting on it is provided by a constant tension force T in the string from which it is suspended. If the speed of the particle is 10 m/s, calculate the value of tension T required to keep the particle in its circular motion.
+
+Answer:  To solve this problem, we need to apply Newton's second law of motion for circular motion, which states that the net force acting on an object moving in a circular path is given by Fc = (m × v²) / r, where m is the mass of the object, v is its velocity, and r is the radius of the circle. First, we need to find the centripetal acceleration (a) using the formula a = v² / r. Plugging in the given values: a = (10m/s)² / 4m = 250/4 m/s² = 62.5 m/s² Next, we can apply Newton's second law of motion to find the net force acting on the particle: Fnet = ma. Since the tension T provides the centripetal force, we can set up the equation: T = m × a Substituting the values of mass (m) and acceleration (a): T = 2 kg × 62.5 m/s² T = 125 N Therefore, the value of tension T required to keep the particle in its circular motion is 125 N.
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 5 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 9.0 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Not an MCQ → 0 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords | Requires multiple reasoning steps
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 17 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 59/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A body of mass 5 kg is moving in a straight line with an initial velocity of 10 m/s. The acceleration of the body varies with time according to the equation a(t) = (2t + 3)m/s^2. Find the displacement of the body after 4 seconds.
+
+A) -32 m
+B) 4 m
+C) 24 m ← CORRECT
+D) 16 m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 6.5 → 4 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 18 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A particle of mass 'm' moves along a straight line with an initial velocity 'u'. The acceleration of the particle is given by a(t) = at^2, where 'a' is a constant. Find the displacement of the particle when it covers a distance of 200 m in time t = 10 s.
+
+A) (400/3) m ← CORRECT
+B) (800/5) m
+C) (3000/a) m
+D) (500*sqrt(a)) m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 7 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 7.3 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 19 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A particle of mass 'm' is moving with an initial velocity 'u' under a constant acceleration 'a'. The time taken by the particle to cover a distance 's' is given by: t = √(2s/m*a)
+
+A) s = 0, u = 10 m/s, a = 4 m/s²
+B) s = 25 m, u = 8 m/s, a = 3 m/s² ← CORRECT
+C) s = 15 m, u = 6 m/s, a = 2 m/s²
+D) s = 20 m, u = 12 m/s, a = -5 m/s²
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 9.7 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 20 | Type: Subjective
+Target: Medium | Analyzed: MEDIUM | Score: 55/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+ A block of mass 'm' is attached to a horizontal, frictionless, massless spring with spring constant 'k'. The block is displaced by an amplitude 'a' from its equilibrium position and released from rest. Find the maximum velocity of the block as a function of 'a', 'g', and 'k'. Express your answer in terms of these variables.
+
+Answer:  The maximum velocity of the block can be found using Newton's second law of motion, which states that the acceleration of an object is proportional to the net force acting upon it. Since the spring is massless and frictionless, the only force acting on the block is the restoring force due to the spring, given by: F = -kx where F is the force, k is the spring constant, and x is the displacement from equilibrium. Since the block is attached to the spring, it will experience a force that opposes its motion. When the block is displaced by amplitude 'a', it will start moving in the direction of displacement due to this opposing force. As the block moves towards equilibrium, the restoring force will increase, causing an acceleration in the opposite direction. The equation of motion for a simple harmonic oscillator can be derived using Newton's second law: F = m*dv/dt = -kx where m is the mass of the block, dv/dt is its acceleration, and x is its displacement from equilibrium. Rearranging this equation, we get: d^2x/dt^2 + (k/m)x = 0 Solving this differential equation, we get: x(t) = a*cos(ω*t) where ω is the angular frequency given by: ω = √(k/m) Now, we can find the velocity of the block as a function of time using the above equation: v(t) = dx/dt = -a*ω*sin(ω*t) The maximum velocity occurs when sin(ω*t) = 1, i.e., at t = π/ω. Substituting this value of t into the expression for v(t), we get: v(max) = a*ω Substituting ω = √(k/m) into this expression, we get: v(max) = a√(k/m) The final answer is: v(max) = a√(k/m)
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 7.6 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Not an MCQ → 0 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 21 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 59/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A 2 kg block is moving on a horizontal frictionless surface with an initial velocity of 10 m/s. The force applied to the block varies with time as F(t) = (4t + 3) N, where t is in seconds. Find the displacement of the block after 5 seconds.
+
+A) 20 m
+B) 25 m ← CORRECT
+C) 30 m
+D) 35 m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 6 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 6.9 → 4 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 22 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 59/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A particle of mass 2 kg is moving in a circular path with a constant speed of 5 m/s. The radius of the circle is 4 meters. Find the acceleration of the particle when it is at the topmost point of its path.
+
+A) 3.75 m/s²
+B) 25/8 m/s² ← CORRECT
+C) 15 m/s²
+D) (5²)/4 = 6.25 m/s²
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 7 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 6.5 → 4 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 23 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+An object of mass 5 kg is moving with an initial velocity of 20 m/s and is subjected to a constant deceleration of 4 m/s². Find its displacement after 8 seconds.
+
+A) -100 m
+B) -80 m ← CORRECT
+C) 40 m
+D) 60 m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 4 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 8.2 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 24 | Type: Subjective
+Target: Medium | Analyzed: MEDIUM | Score: 52/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A car is moving in a circular path with a speed of 20 m/s and an acceleration of 4 m/s². Find the force acting on the car to keep it moving in the circular path.
+
+Answer: To find the force acting on the car, we need to use Newton's second law of motion and the concept of centripetal acceleration. The formula for centripetal acceleration is a = v²/r, where 'a' is the centripetal acceleration, 'v' is the velocity, and 'r' is the radius of the circular path. First, we need to find the radius of the circular path using the given speed and acceleration: a = 4 m/s² v = 20 m/s Using the formula a = v²/r, we can rearrange it to find the radius 'r': r = v²/a = (20 m/s)² / 4 m/s² = 400/4 = 100 m Now that we have the radius, we can use Newton's second law of motion: F = ma where 'F' is the force, 'm' is the mass, and 'a' is the acceleration. However, we are not given the mass of the car. To find it, we need to consider another concept: centripetal force. The centripetal force required to keep an object moving in a circular path can be calculated using the formula: Fc = (m × v²) / r Since the car is moving in a circular path, the force acting on it must be equal to the centripetal force. Therefore, we can set up the equation: F = m × 4 m/s² = (m × v²) / r Substituting the values of 'v' and 'r', we get: 20 m/s² = (m × (20 m/s)²) / 100 m Now, solving for 'm': m = (20 m/s² × 100 m) / (20 m/s)² = 2000/400 = 5 kg Now that we have the mass of the car, we can find the force acting on it using Newton's second law of motion: F = ma = 5 kg × 4 m/s² = 20 N
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 7 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 6.6 → 4 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Not an MCQ → 0 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Question 25 | Type: MCQ
+Target: Medium | Analyzed: MEDIUM | Score: 61/100
+DOK Level: 2 - DOK 2 (Skills/Concepts)
+================================================================================
+
+A particle of mass 2 kg is moving with an initial velocity of 10 m/s. The acceleration of the particle varies with time according to the equation a(t) = 2t - 5, where 'a' is in m/s² and 't' is in seconds. Find the displacement of the particle when it has traveled for 8 seconds.
+
+A) 20 m
+B) 30 m ← CORRECT
+C) 40 m
+D) 50 m
+
+Difficulty Analysis:
+  • Concepts: 1 concept(s): Newton'S Laws → 10 pts
+  • Steps: 8 reasoning steps → 20 pts
+  • Bloom: Bloom's Apply → 12 pts
+  • DOK: DOK 2 (Skills/Concepts) → 10 pts
+  • Language: FK Grade 7.8 → 7 pts
+  • Time: ~3 minutes → 7 pts
+  • Distractors: Moderate distractors → 8 pts
+
+DOK Reasoning: Question requires application of skills or conceptual understanding | Contains DOK 2 keywords
+
+--------------------------------------------------------------------------------
+
